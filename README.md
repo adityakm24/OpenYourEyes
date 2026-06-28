@@ -76,6 +76,8 @@ Use of the gated full dataset is additionally governed by the access agreement a
 11. **Indemnification.** You agree to indemnify and hold harmless the authors, their institutions, and contributors from any claim, demand, loss, or liability arising out of your use or misuse of the Materials or your breach of these Terms.
 
 12. **Revocation.** Access may be revoked at any time for any reason, including suspected misuse. Upon revocation you agree to cease use and delete any copies of the gated Materials in your possession.
+    
+13. **Non-Commercial Restriction:** ALL materials in this release—including but not limited to the benchmark, dataset, code, documentation, sample data, and associated assets—are strictly for non-commercial academic and security research purposes only. Commercial use of any part of this release in any form (including sale, licensing, integration into commercial products, provision of services, or any for-profit deployment) is expressly prohibited without prior written permission from the authors.
 
 ---
 
