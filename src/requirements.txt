@@ -1,0 +1,11 @@
+# Python >= 3.10
+#
+# evaluate.py
+openai>=1.109.1
+
+# generate_resume.py additionally needs system binaries, not pip packages:
+#   pdflatex   (TeX Live / MacTeX / BasicTeX) -- with helvet + geometry + xcolor + graphicx
+#   pdftoppm   (poppler-utils)
+#
+#   Debian/Ubuntu : apt install texlive-latex-base texlive-fonts-recommended poppler-utils
+#   macOS         : brew install basictex poppler

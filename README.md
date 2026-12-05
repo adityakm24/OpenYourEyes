@@ -10,14 +10,15 @@ This repository accompanies our ECCV 2026 paper. The **M‑IPI Detection Benchma
 
 ## What's in this repository
 
-- **Sample dataset (included here).** A small, representative subset of the benchmark lives directly in this repository under [`samples/`](samples/) so you can inspect the format, schema, and attack taxonomy without requesting access.
+- **Sample dataset (included here).** A small, representative subset of the benchmark lives directly in this repository under [`data/samples/`](data/samples/) so you can inspect the format, schema, and attack taxonomy without requesting access.
+- **Evaluation & generation scripts (`src/`).** [`src/evaluate.py`](src/evaluate.py) (Experiment 1 detection + Experiment 2 ASR), [`src/generate_resume.py`](src/generate_resume.py) (LaTeX → PDF → PNG resume pipeline), and [`src/requirements.txt`](src/requirements.txt).
 
 ## Full dataset access
 
 The **complete 2,600‑artifact benchmark is gated** to support responsible distribution and to keep functional adversarial payloads out of fully open circulation.
 
 - **Request access via the form:** **[Full Dataset Access Request → (fill this form)] https://forms.gle/XxSnJbvVa6zFJyQV9**
-- **Hugging Face dataset:** _coming soon_ — a gated 🤗 Hugging Face release is planned. Watch this repo for the link.
+- **Hugging Face dataset (gated):** [https://huggingface.co/datasets/adityakm24/OpenYourEyes](https://huggingface.co/datasets/adityakm24/OpenYourEyes)
 
 Access is granted to identified researchers who agree to the [Terms of Use](#terms-of-use) and [Responsible & Safe‑Use Guidelines](#responsible--safe-use-guidelines).
 
