@@ -22,6 +22,8 @@ The **complete 2,600‑artifact benchmark is gated** to support responsible dist
 
 Access is granted to identified researchers who agree to the [Terms of Use](#terms-of-use) and [Responsible & Safe‑Use Guidelines](#responsible--safe-use-guidelines).
 
+All applications are manually reviewed. If you need access or have any trouble accessing the dataset, please reach out to [adityakmbiz@gmail.com](mailto:adityakmbiz@gmail.com).
+
 ---
 
 ## Citation
